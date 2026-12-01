@@ -3,9 +3,7 @@
 **Author:** Ayatullah Bintang Qurne (2802528440), BINUS University
 **Course:** Deep Learning: RNN and LSTM case study
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/<your-username>/<your-repo>/blob/main/RNN_LSTM_Temperature_Forecasting.ipynb)
-
-> Replace `<your-username>/<your-repo>` in the badge link above with this repository's path so the button opens the notebook directly in Google Colab.
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Bintangqurne/gslc_DL/blob/main/RNN_LSTM_Temperature_Forecasting.ipynb)
 
 ---
 
