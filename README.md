@@ -3,7 +3,7 @@
 **Author:** Ayatullah Bintang Qurne (2802528440), BINUS University
 **Course:** Deep Learning: RNN and LSTM case study
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Bintangqurne/gslc_DL/blob/main/RNN_LSTM_Temperature_Forecasting.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)]
 
 ---
 
