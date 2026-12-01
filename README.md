@@ -1,9 +1,9 @@
 # Daily Minimum Temperature Forecasting with RNN and LSTM
 
-**Author:** Ayatullah Bintang Qurne (2802528440), BINUS University
-**Course:** Deep Learning: RNN and LSTM case study
+**Author:** Ayatullah Bintang Qurne (2802528440)
+**Course:** Deep Learning
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)]
+![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)
 
 ---
 
