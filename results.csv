@@ -1,0 +1,5 @@
+,MAE,RMSE,R2
+Persistence (baseline),2.025,2.582,0.552
+30-day mean (baseline),2.041,2.684,0.515
+SimpleRNN,1.805,2.323,0.637
+LSTM,1.778,2.295,0.646
